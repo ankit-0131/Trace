@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --trace-bg: #070707;
+  --trace-secondary: #0D0D0D;
+  --trace-surface: #111111;
+  --trace-elevated: #171717;
+  --trace-border: rgba(255, 255, 255, 0.10);
+  --trace-text-primary: #F4F4F0;
+  --trace-text-secondary: #969690;
+  --trace-accent: #FF5A36;
+  --trace-success: #43A979;
+  --trace-warning: #D59A35;
+  --trace-error: #E05252;
+}
+body {
+  background-color: var(--trace-bg);
+  color: var(--trace-text-primary);
+  font-family: 'Playpen Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom focus ring defaults */
+.focus-ring:focus-visible {
+  outline: 2px solid var(--trace-accent);
+  outline-offset: 2px;
+}
+
+/* Smooth scrolling by default, disabled for reduced motion */
+html {
+  scroll-behavior: smooth;
+  background-color: var(--trace-bg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  
+  *,
+  *::before,
+  *::after {
+    animation-delay: -1ms !important;
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    background-attachment: initial !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0s !important;
+    transition-delay: 0s !important;
+  }
+}
+
+/* Technical backgrounds */
+.tech-grid {
+  background-image: 
+    linear-gradient(to right, rgba(255,255,255,0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255,255,255,0.02) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
